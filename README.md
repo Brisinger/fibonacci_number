@@ -1,5 +1,7 @@
 # Fibonacci Number Generator in Rust
 
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+
 A simple Rust program that calculates the nth term in the Fibonacci sequence. The program takes a term number as input and returns the corresponding Fibonacci number.
 
 ## Features
